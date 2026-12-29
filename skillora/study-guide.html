@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f6f0">
+  <meta name="description" content="A searchable COPA NSQF 2022 module map and original cybersecurity study notes based on the supplied PDFs.">
+  <title>PDF Study Guide — Skillora</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="study-guide.css">
+  <script src="study-guide.js" defer></script>
+</head>
+<body class="study-page">
+  <header class="topbar">
+    <a class="brand" href="index.html#home" aria-label="Skillora home"><span class="brand-mark">s<span>.</span></span><span>skillora</span></a>
+    <nav class="main-nav study-nav" aria-label="Study guide navigation">
+      <a href="#copa">COPA modules</a><a href="#cyber">Cybersecurity</a><a href="#recon">Reconnaissance</a><a href="#sources">PDF sources</a>
+    </nav>
+    <a class="nav-cta" href="index.html">Main site <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="study-hero">
+      <div class="wrap study-hero-inner">
+        <div class="eyebrow"><span class="live-dot"></span> BUILT FROM YOUR READING SET</div>
+        <h1>Your PDFs,<br><em>mapped into a study path.</em></h1>
+        <p>Explore the COPA NSQF 2022 theory and practical modules, then follow the cybersecurity topics through the supplied thesis, lab guide and visual companion.</p>
+        <div class="study-pills"><span>42 COPA modules</span><span>Theory + practical</span><span>Python or Java elective</span><span>Cybersecurity reading map</span></div>
+        <a href="#copa" class="button button-dark">Browse the modules <span>↓</span></a>
+      </div>
+    </section>
+
+    <section class="study-intro wrap">
+      <div class="study-intro-mark">01</div>
+      <div><h2>Use the theory to prepare.<br>Use the practicals to build.</h2><p>The NIMI books cover a one-year, 1200-hour COPA course. Their theory and workshop exercises are designed to support each other, so study the related topic before doing its practical exercise.</p></div>
+      <div class="study-intro-stat"><b>NSQF 3</b><span>Revised 2022<br>IT &amp; ITES</span></div>
+    </section>
+
+    <section class="study-section wrap" id="copa">
+      <div class="study-section-head"><div><div class="eyebrow">THE COPA COURSE MAP</div><h2>From computer basics<br>to a working application.</h2></div><div class="study-search-wrap"><label class="search-box"><span>⌕</span><input id="study-search" type="search" placeholder="Search modules or topics…" aria-label="Search study guide"><kbd>Ctrl K</kbd></label><div id="study-result-count">Showing all course topics</div></div></div>
+
+      <div class="study-groups">
+        <details class="study-group" open>
+          <summary><span class="group-no">01</span><span class="group-title">Computer foundations</span><span class="group-range">MODULES 01–06</span><span class="group-toggle">+</span></summary>
+          <div class="module-grid">
+            <article class="module-row" data-search="safe working practices electrical safety hazard fire extinguisher"><b>01</b><div><h3>Safe Working Practices</h3><p>Recognize lab hazards, electrical safety signs and safe responses to an electrical fire.</p></div></article>
+            <article class="module-row" data-search="assemble desktop PC peripherals components motherboard"><b>02</b><div><h3>Assemble a Desktop PC</h3><p>Identify the parts of a desktop system and understand how its peripherals and internal components fit together.</p></div></article>
+            <article class="module-row" data-search="Windows operating system files folders accounts shortcuts printing scanning"><b>03</b><div><h3>Using Windows Operating System</h3><p>Navigate the interface, manage files and accounts, customize settings and use common system tools.</p></div></article>
+            <article class="module-row" data-search="computer basics software installation BIOS Windows OS drivers troubleshoot Wi-Fi Bluetooth"><b>04</b><div><h3>Computer Basics &amp; Software Installation</h3><p>Work with BIOS settings, operating-system setup, partitions, drivers, applications and common installation issues.</p></div></article>
+            <article class="module-row" data-search="DOS command line interface files folders commands"><b>05</b><div><h3>DOS Command Line Interface</h3><p>Use command-line instructions to inspect and manage files and folders.</p></div></article>
+            <article class="module-row" data-search="Ubuntu Linux operating system basic commands applications"><b>06</b><div><h3>Ubuntu Linux &amp; Basic Commands</h3><p>Explore the Linux environment, install applications and practise directory, file and system commands.</p></div></article>
+          </div>
+        </details>
+
+        <details class="study-group">
+          <summary><span class="group-no">02</span><span class="group-title">Documents &amp; office work</span><span class="group-range">MODULES 07–13</span><span class="group-toggle">+</span></summary>
+          <div class="module-grid">
+            <article class="module-row" data-search="word processing documents navigation save share inspect accessibility"><b>07</b><div><h3>Using Word Processing Software</h3><p>Navigate, format, save, share and inspect documents for accessibility and compatibility issues.</p></div></article>
+            <article class="module-row" data-search="format documents text paragraphs sections page setup columns"><b>08</b><div><h3>Format Documents</h3><p>Shape text and paragraphs, organize sections and adjust page layout.</p></div></article>
+            <article class="module-row" data-search="tables lists bullets numbering word processing"><b>09</b><div><h3>Manage Tables and Lists</h3><p>Create and adjust tables, then format numbered and bulleted lists.</p></div></article>
+            <article class="module-row" data-search="references footnotes endnotes bibliography citations table of contents"><b>10</b><div><h3>Create and Manage References</h3><p>Organize citations, notes, bibliography entries and reference tables.</p></div></article>
+            <article class="module-row" data-search="graphics illustrations text boxes shapes pictures alt text"><b>11</b><div><h3>Manage Graphic Elements</h3><p>Add, format and position illustrations, shapes and text boxes in a document.</p></div></article>
+            <article class="module-row" data-search="collaboration comments tracked changes review"><b>12</b><div><h3>Manage Document Collaboration</h3><p>Use comments and tracked changes to review and revise a shared document.</p></div></article>
+            <article class="module-row" data-search="mail merge mailing list labels envelopes"><b>13</b><div><h3>Manage Mailings</h3><p>Prepare mailing lists, labels and envelopes with mail-merge features.</p></div></article>
+          </div>
+        </details>
+
+        <details class="study-group">
+          <summary><span class="group-no">03</span><span class="group-title">Spreadsheets &amp; data</span><span class="group-range">MODULES 14–19</span><span class="group-toggle">+</span></summary>
+          <div class="module-grid">
+            <article class="module-row" data-search="spreadsheet workbook worksheets import data format views collaboration"><b>14</b><div><h3>Worksheets and Workbooks</h3><p>Create and navigate workbooks, import data, set up sheets and prepare files for collaboration.</p></div></article>
+            <article class="module-row" data-search="spreadsheet data cells ranges format named ranges"><b>15</b><div><h3>Manage Data Cells and Ranges</h3><p>Manipulate, format and name cell ranges so worksheet data stays organized.</p></div></article>
+            <article class="module-row" data-search="spreadsheet tables table data sort filter"><b>16</b><div><h3>Manage Tables and Table Data</h3><p>Build structured tables, add totals, sort rows and filter records.</p></div></article>
+            <article class="module-row" data-search="Excel formulas functions SUM AVERAGE MIN MAX COUNT IF text functions"><b>17</b><div><h3>Formulas and Functions</h3><p>Use references, calculations, conditional logic and text functions to transform worksheet data.</p></div></article>
+            <article class="module-row" data-search="charts data visualization chart series labels trend lines"><b>18</b><div><h3>Manage Charts</h3><p>Choose a chart, arrange its data series and format the labels and other chart elements.</p></div></article>
+            <article class="module-row" data-search="pivot tables aggregate summarize filter data"><b>19</b><div><h3>Manage Pivot Tables</h3><p>Summarize a data range by fields, filters and calculations such as sum, count and average.</p></div></article>
+          </div>
+        </details>
+
+        <details class="study-group">
+          <summary><span class="group-no">04</span><span class="group-title">Presentations</span><span class="group-range">MODULES 20–26</span><span class="group-toggle">+</span></summary>
+          <div class="module-grid">
+            <article class="module-row" data-search="PowerPoint presentation slides templates masters views"><b>20</b><div><h3>PowerPoint Presentations</h3><p>Open and organize slides, choose layouts, work with masters and prepare a slide show.</p></div></article>
+            <article class="module-row" data-search="presentation format text paragraphs sections"><b>21</b><div><h3>Format Presentations</h3><p>Arrange presentation text and paragraphs, and structure slides into sections.</p></div></article>
+            <article class="module-row" data-search="presentation tables bulleted text lists"><b>22</b><div><h3>Manage Tables and Bulleted Text</h3><p>Present structured information using tables and readable bullet lists.</p></div></article>
+            <article class="module-row" data-search="presentation graphics illustrations text boxes pictures"><b>23</b><div><h3>Manage Graphic Elements</h3><p>Insert and format images, illustrations and text boxes on slides.</p></div></article>
+            <article class="module-row" data-search="presentation audio video multimedia"><b>24</b><div><h3>Manage Audio and Video</h3><p>Add and arrange audio and video elements in a presentation.</p></div></article>
+            <article class="module-row" data-search="slide transitions animations presentation"><b>25</b><div><h3>Manage Transitions and Animations</h3><p>Use transitions between slides and animations to reveal slide content.</p></div></article>
+            <article class="module-row" data-search="presentation collaboration comments review"><b>26</b><div><h3>Manage Collaboration</h3><p>Review presentation feedback and manage comments.</p></div></article>
+          </div>
+        </details>
+
+        <details class="study-group">
+          <summary><span class="group-no">05</span><span class="group-title">Databases</span><span class="group-range">MODULES 27–29</span><span class="group-toggle">+</span></summary>
+          <div class="module-grid">
+            <article class="module-row" data-search="MySQL database installation tables keys data integrity SQL"><b>27</b><div><h3>Demonstrate on MySQL</h3><p>Set up MySQL, create databases and tables, and learn how keys and integrity rules organize data.</p></div></article>
+            <article class="module-row" data-search="database queries SQL insert delete update"><b>28</b><div><h3>Demonstrate on Queries</h3><p>Work with database queries that add, change and remove records.</p></div></article>
+            <article class="module-row" data-search="database functions number date character SQL"><b>29</b><div><h3>Demonstrate on Functions</h3><p>Use database functions to work with numeric values, dates and character data.</p></div></article>
+          </div>
+        </details>
+
+        <details class="study-group">
+          <summary><span class="group-no">06</span><span class="group-title">Networks &amp; web development</span><span class="group-range">MODULES 30–32</span><span class="group-toggle">+</span></summary>
+          <div class="module-grid">
+            <article class="module-row" data-search="network configure computer LAN IP IPv4 IPv6 DHCP firewall troubleshoot"><b>30</b><div><h3>Set Up and Configure a Computer Network</h3><p>Connect computers, work with network devices and addressing, share resources, configure a LAN and troubleshoot connectivity.</p></div></article>
+            <article class="module-row" data-search="HTML CSS static web pages tags elements attributes"><b>31</b><div><h3>Create Simple Static Web Pages</h3><p>Use HTML elements and CSS rules to build and format a basic web page.</p></div></article>
+            <article class="module-row" data-search="JavaScript dynamic pages variables data types loops arrays errors IIS deployment"><b>32</b><div><h3>Embed JavaScript in HTML Pages</h3><p>Add variables, decisions, loops and arrays; handle errors and prepare a dynamic page for deployment.</p></div></article>
+          </div>
+        </details>
+
+        <details class="study-group">
+          <summary><span class="group-no">07</span><span class="group-title">Analytics, safety &amp; cloud</span><span class="group-range">MODULES 33–37</span><span class="group-toggle">+</span></summary>
+          <div class="module-grid">
+            <article class="module-row" data-search="Excel advanced formulas macros Power Query Power BI charts PivotTable visualization"><b>33</b><div><h3>Data Visualization or Analysis using Excel</h3><p>Explore advanced formulas, macros, lookups, charts, PivotTables, Power Query and Power BI.</p></div></article>
+            <article class="module-row" data-search="ecommerce products services transactions payment gateway security"><b>34</b><div><h3>Browse E-Commerce Sites</h3><p>Understand how online stores present products and handle orders, payments and common security concerns.</p></div></article>
+            <article class="module-row" data-search="protect information computers networks viruses spyware malicious code firewall privacy"><b>35</b><div><h3>Protect Information, Computers and Networks</h3><p>Recognize malicious-code risks and study protective practices such as firewall use and privacy awareness.</p></div></article>
+            <article class="module-row" data-search="cloud computing IaaS PaaS SaaS host website"><b>36</b><div><h3>Cloud Computing</h3><p>Compare IaaS, PaaS and SaaS, then understand how a website can be hosted in the cloud.</p></div></article>
+            <article class="module-row" data-search="application development life cycle requirements design development test deployment roles"><b>37</b><div><h3>Application Development Life Cycle</h3><p>Identify the phases of an application project and the roles involved in each phase.</p></div></article>
+          </div>
+        </details>
+
+        <details class="study-group">
+          <summary><span class="group-no">08</span><span class="group-title">Elective I · Python</span><span class="group-range">MODULES 38–42</span><span class="group-toggle">+</span></summary>
+          <div class="module-grid">
+            <article class="module-row" data-search="Python install environment command line IDE run program"><b>38</b><div><h3>Set Up and Run Python</h3><p>Install the environment and run a program from the command line or an IDE.</p></div></article>
+            <article class="module-row" data-search="Python variables data types operators strings input output dates precedence"><b>39</b><div><h3>Variables, Types and Operators</h3><p>Practise variables, values, strings, input and output, dates, operators and evaluation order.</p></div></article>
+            <article class="module-row" data-search="Python branching conditional iteration loops if"><b>40</b><div><h3>Branching and Iteration</h3><p>Read and construct code that chooses between paths and repeats work with loops.</p></div></article>
+            <article class="module-row" data-search="Python comments docstrings list tuple set dictionary comprehension"><b>41</b><div><h3>Documentation and Collections</h3><p>Document code and work with lists, tuples, sets, dictionaries and comprehensions.</p></div></article>
+            <article class="module-row" data-search="Python built-in modules solve computing problems"><b>42</b><div><h3>Built-In Modules</h3><p>Use Python modules to solve more involved computing tasks.</p></div></article>
+          </div>
+        </details>
+
+        <details class="study-group">
+          <summary><span class="group-no">09</span><span class="group-title">Elective II · Java</span><span class="group-range">MODULES 38–42</span><span class="group-toggle">+</span></summary>
+          <div class="module-grid">
+            <article class="module-row" data-search="Java install classpath hello program"><b>38</b><div><h3>Set Up Java and Run a Program</h3><p>Install Java, configure the class path and build a first small program.</p></div></article>
+            <article class="module-row" data-search="Java data types operators variables scanner console strings arrays"><b>39</b><div><h3>Types, Variables and Input</h3><p>Use data types, operators, variables, keyboard input and core text and array operations.</p></div></article>
+            <article class="module-row" data-search="Java if else switch break continue loops"><b>40</b><div><h3>Decisions and Loops</h3><p>Use conditional statements, switch cases and loops to control the order a program runs.</p></div></article>
+            <article class="module-row" data-search="Java classes objects methods constructors inheritance override"><b>41</b><div><h3>Classes, Objects and Methods</h3><p>Build classes, create objects, pass values to methods and explore constructors and inheritance.</p></div></article>
+            <article class="module-row" data-search="Java abstract classes interfaces packages"><b>42</b><div><h3>Abstraction and Packages</h3><p>Study abstract classes, interfaces, overrides and packages as ways to organize Java programs.</p></div></article>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="cyber-reading" id="cyber">
+      <div class="wrap study-section">
+        <div class="study-section-head"><div><div class="eyebrow">CYBERSECURITY READING MAP</div><h2>Understand risks.<br>Learn the defenses.</h2></div><p class="study-head-note">The cybersecurity PDFs cover ethical hacking, web and network risks, tools and practice labs. These notes keep the focus on safe learning and protection.</p></div>
+        <div class="cyber-topic-grid">
+          <article class="cyber-topic" data-search="ethical hacking permission careers scope information security"><span>01 / FOUNDATION</span><h3>Ethics and scope</h3><p>Ethical security work starts with permission, a clear boundary for testing and care for other people’s information.</p></article>
+          <article class="cyber-topic" data-search="OSINT privacy public information footprinting reconnaissance passive active WHOIS DNS"><span>02 / RECONNAISSANCE</span><h3>Footprinting &amp; OSINT</h3><p>Learn how public information, domain records and network context can reveal an organization’s exposure—and why privacy and scope matter.</p></article>
+          <article class="cyber-topic" data-search="network scanning service operating system fingerprint Nmap authorized lab"><span>03 / NETWORKS</span><h3>Network assessment concepts</h3><p>The supplied materials introduce hosts, ports, services and operating-system identification in a controlled practice lab.</p></article>
+          <article class="cyber-topic" data-search="SQL injection parameterized queries database protection"><span>04 / DATABASE SECURITY</span><h3>SQL injection risks</h3><p>Study how unsafe handling of input can affect a database, then focus on parameterized queries, least privilege and careful error handling.</p></article>
+          <article class="cyber-topic" data-search="XSS CSRF web application security output encoding tokens"><span>05 / WEB SECURITY</span><h3>Browser-side risks</h3><p>The thesis discusses XSS and CSRF. Defensive themes include safe output handling, request checks and thoughtful session design.</p></article>
+          <article class="cyber-topic" data-search="WAF file inclusion remote code execution shell upload vulnerabilities mitigation"><span>06 / APPLICATION RISKS</span><h3>Vulnerability awareness</h3><p>WAFs, file inclusion, remote execution and shell-upload topics are useful for recognizing exposure and understanding layered defenses.</p></article>
+          <article class="cyber-topic" data-search="DOS DDOS denial service resilience availability firewall"><span>07 / AVAILABILITY</span><h3>Service disruption</h3><p>Learn what denial-of-service risks mean for availability, and how monitoring, rate controls and recovery planning support resilience.</p></article>
+          <article class="cyber-topic" data-search="Burp Suite PortSwigger Kali Linux labs security tools authorization"><span>08 / PRACTICE</span><h3>Tools in a legal lab</h3><p>The reading set names Kali Linux, Burp Suite, Nmap and PortSwigger labs. Keep tool practice within the lab and written scope.</p></article>
+          <article class="cyber-topic" data-search="wireless client side social engineering Active Directory best practices report"><span>09 / FURTHER TOPICS</span><h3>Networks, devices and people</h3><p>Other chapters cover wireless security, client-side risks, social engineering, Active Directory and real-world security practices.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="study-section wrap recon-section" id="recon">
+      <div class="recon-heading"><div><div class="eyebrow">FROM THE FOOTPRINTING &amp; RECON LAB PDF</div><h2>Two ways to gather context.</h2></div><p>Passive work studies already-public information. Active work interacts with a system, so only do it inside an approved practice environment.</p></div>
+      <div class="recon-columns">
+        <article class="recon-card"><span class="recon-label">LOW-INTERACTION RESEARCH</span><h3>Passive reconnaissance</h3><p>Build an understanding from information that is already available. The lab guide introduces domain and public-source research, including WHOIS, DNS and search-based discovery.</p><div class="recon-tags"><span>WHOIS</span><span>DNS</span><span>Public sources</span><span>Privacy</span></div></article>
+        <article class="recon-card recon-card-dark"><span class="recon-label">AUTHORIZED LAB ONLY</span><h3>Active reconnaissance</h3><p>Controlled exercises study network discovery, ports, services and operating-system clues. The goal is to understand exposure on systems you are authorized to assess.</p><div class="recon-tags"><span>Scope first</span><span>Lab network</span><span>Document results</span></div></article>
+      </div>
+      <div class="lab-note"><span>!</span><p>Do not test a public website, person or network without explicit permission. The supplied lab material is for practice in its provided environment.</p></div>
+    </section>
+
+    <section class="source-list" id="sources"><div class="wrap study-section"><div class="eyebrow">THE PROVIDED PDF SET</div><h2>Six references.<br>One connected learning path.</h2><div class="source-grid">
+      <article><span>01 / COPA THEORY</span><h3>COPA — Trade Theory</h3><p>Revised 2022 syllabus across core computing, applications, databases, networks, web, security, cloud and programming.</p></article>
+      <article><span>02 / PRACTICALS</span><h3>COPA — Trade Practical, Volume I</h3><p>Workshop practice from safe computer use through office applications and database work.</p></article>
+      <article><span>03 / PRACTICALS</span><h3>COPA — Trade Practical, Volume II</h3><p>Exercises for networking, web development, analytics, security, cloud and the Python or Java elective.</p></article>
+      <article><span>04 / CYBERSECURITY</span><h3>Cyber Security &amp; Ethical Hacking thesis</h3><p>Student research covering OSINT, web-security risks, network security tools and practice labs.</p></article>
+      <article><span>05 / PRACTICE LAB</span><h3>Footprinting and Reconnaissance</h3><p>Lab exercises introducing passive and active reconnaissance concepts and their learning outcomes.</p></article>
+      <article><span>06 / VISUAL COMPANION</span><h3>Ethical hacking image companion</h3><p>ISBN 9781801818933; chapter visuals covering ethical hacking, lab setup, reconnaissance, vulnerability and network topics.</p></article>
+    </div><p class="study-credit">This guide is written in original wording from the topics in the supplied PDFs. It is a study map, not a replacement for the manuals; use your copies for the full explanations and exercises.</p></div></section>
+  </main>
+  <footer class="footer study-footer"><div class="wrap footer-top"><a class="brand" href="index.html"><span class="brand-mark">s<span>.</span></span><span>skillora</span></a><p>Study carefully.<br>Practice responsibly.</p><a class="back-top" href="#top">BACK TO TOP <span>↑</span></a></div><div class="wrap footer-bottom"><span>SKILLORA · PDF STUDY GUIDE</span><span>Independent educational project · Not an official NIMI website</span><span><a href="index.html">Return to main site ↗</a></span></div></footer>
+</body>
+</html>
+
