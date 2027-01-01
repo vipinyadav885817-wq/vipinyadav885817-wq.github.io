@@ -1,9 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://vipinyadav885817-wq.github.io/</loc></url>
-  <url><loc>https://vipinyadav885817-wq.github.io/learn.html</loc></url>
-  <url><loc>https://vipinyadav885817-wq.github.io/networking.html</loc></url>
-  <url><loc>https://vipinyadav885817-wq.github.io/article.html</loc></url>
-  <url><loc>https://vipinyadav885817-wq.github.io/privacy.html</loc></url>
-  <url><loc>https://vipinyadav885817-wq.github.io/terms.html</loc></url>
+  <url><loc>https://vipinyadav885817-wq.github.io/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://vipinyadav885817-wq.github.io/learn.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://vipinyadav885817-wq.github.io/complete-library.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://vipinyadav885817-wq.github.io/networking.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://vipinyadav885817-wq.github.io/privacy.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://vipinyadav885817-wq.github.io/terms.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://vipinyadav885817-wq.github.io/library/networking.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://vipinyadav885817-wq.github.io/library/linux.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://vipinyadav885817-wq.github.io/library/security.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://vipinyadav885817-wq.github.io/library/web-safety.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://vipinyadav885817-wq.github.io/library/threat-awareness.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://vipinyadav885817-wq.github.io/library/ethical-practice.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://vipinyadav885817-wq.github.io/library/algorithms.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://vipinyadav885817-wq.github.io/library/java-programming.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://vipinyadav885817-wq.github.io/library/python-programming.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://vipinyadav885817-wq.github.io/library/c-programming.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://vipinyadav885817-wq.github.io/library/web-development.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://vipinyadav885817-wq.github.io/library/sql-database-systems.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://vipinyadav885817-wq.github.io/library/core-computer-science.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://vipinyadav885817-wq.github.io/library/ai-data-science.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://vipinyadav885817-wq.github.io/library/devops-cloud.html</loc><lastmod>2027-01-01</lastmod></url>
 </urlset>
